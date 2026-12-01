@@ -1,1 +1,5 @@
-
+Solid Rectangle Pattern:
+******
+******
+******
+******
