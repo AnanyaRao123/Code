@@ -1,3 +1,4 @@
+
 Solid Rectangle Pattern:
 
 000000
