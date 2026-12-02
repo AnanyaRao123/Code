@@ -1,4 +1,5 @@
 Half Pyramid:
+
 0
 
 00
