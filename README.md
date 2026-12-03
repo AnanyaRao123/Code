@@ -7,4 +7,5 @@ Printing patterns using Java:
 6. Half Pyramid with Numbers
 7. Inverted Half Pyramid with Numbers
 8. Floyd's Triangle
+9. 0-1 Triangle
    
