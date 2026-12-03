@@ -9,3 +9,4 @@ Printing patterns using Java:
 8. Floyd's Triangle
 9. 0-1 Triangle
 10. Solid Rhombus
+11. Number Pyramid
