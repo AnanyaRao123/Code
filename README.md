@@ -5,3 +5,4 @@ Printing patterns using Java:
 4. Inverted Half Pyramid
 5. Inverted Half Pyramid (Rotated by 180 deg )
 6. Half Pyramid with Numbers
+7. Inverted Half Pyramid with Numbers
