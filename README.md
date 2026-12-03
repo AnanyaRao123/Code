@@ -10,3 +10,4 @@ Printing patterns using Java:
 9. 0-1 Triangle
 10. Solid Rhombus
 11. Number Pyramid
+12. Palindromic Number Pyramid
