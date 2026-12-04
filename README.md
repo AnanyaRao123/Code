@@ -11,3 +11,4 @@ Printing patterns using Java:
 10. Solid Rhombus
 11. Number Pyramid
 12. Palindromic Number Pyramid
+13. Butterfly Pattern
