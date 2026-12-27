@@ -1,14 +1,18 @@
-Printing patterns using Java:
-1. Solid Rectangle
-2. Hollow Rectangle
-3. Half Pyramid
-4. Inverted Half Pyramid
-5. Inverted Half Pyramid (Rotated by 180 deg )
-6. Half Pyramid with Numbers
-7. Inverted Half Pyramid with Numbers
-8. Floyd's Triangle
-9. 0-1 Triangle
-10. Solid Rhombus
-11. Number Pyramid
-12. Palindromic Number Pyramid
-13. Butterfly Pattern
+1. Pattern:
+&emsp;1. Solid Rectangle
+&emsp;2. Hollow Rectangle
+&emsp;3. Half Pyramid
+&emsp;4. Inverted Half Pyramid
+&emsp;5. Inverted Half Pyramid (Rotated by 180 deg )
+&emsp;6. Half Pyramid with Numbers
+&emsp;7. Inverted Half Pyramid with Numbers
+&emsp;8. Floyd's Triangle
+&emsp;9. 0-1 Triangle
+&emsp;10. Solid Rhombus
+&emsp;11. Number Pyramid
+&emsp;12. Palindromic Number Pyramid
+&emsp;13. Butterfly Pattern
+
+2. Fuction:
+&emsp;1. Add two numbers
+&emsp;2.
