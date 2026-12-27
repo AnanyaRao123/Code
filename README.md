@@ -18,3 +18,5 @@
    
 &emsp;1. Add two numbers
 &emsp;2. Factorial
+&emsp;3. Sum of Odd Numbers from 1 to n
+&emsp;4.
