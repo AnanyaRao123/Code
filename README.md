@@ -14,7 +14,7 @@
 &emsp;12. Palindromic Number Pyramid
 &emsp;13. Butterfly Pattern
 
-3. Fuction:
+2. Fuction:
    
 &emsp;1. Add two numbers
 &emsp;2.
