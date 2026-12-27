@@ -17,4 +17,4 @@
 2. Fuction:
    
 &emsp;1. Add two numbers
-&emsp;2.
+&emsp;2. Factorial
