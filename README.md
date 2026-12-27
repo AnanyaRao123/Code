@@ -1,4 +1,5 @@
 1. Pattern:
+
 &emsp;1. Solid Rectangle
 &emsp;2. Hollow Rectangle
 &emsp;3. Half Pyramid
@@ -13,6 +14,7 @@
 &emsp;12. Palindromic Number Pyramid
 &emsp;13. Butterfly Pattern
 
-2. Fuction:
+3. Fuction:
+   
 &emsp;1. Add two numbers
 &emsp;2.
