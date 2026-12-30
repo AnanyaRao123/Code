@@ -20,3 +20,5 @@
 &emsp;2. Factorial
 &emsp;3. Average of three numbers
 &emsp;4. Sum of Odd Numbers from 1 to n
+&emsp;5. Greatest of two numbers
+
