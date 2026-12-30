@@ -22,3 +22,4 @@
 &emsp;4. Sum of Odd Numbers from 1 to n
 &emsp;5. Greatest of two numbers
 &emsp;6. Circumference of a circle
+&emsp;7. Eligibility to vote
