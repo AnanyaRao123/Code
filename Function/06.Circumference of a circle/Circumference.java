@@ -1,0 +1,12 @@
+import java.util.Scanner;
+import java.lang.Math;
+public class Circumference {
+    public static double circumference(int radius){
+        return 2*Math.PI*radius;
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int radius = sc.nextInt();
+        System.out.println("Circumference of a circle of radius "+radius+" is:"+circumference(radius));
+    }
+}
