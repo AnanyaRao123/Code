@@ -1,4 +1,4 @@
-Program to enter the numbers till the user wants and at the end it should display the count of positive, negative and zeros entered.
+Two numbers are entered by the user, base and exponent. Write a function to find the value of one number raised to the power of another:
 
 Input: 
 
