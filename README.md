@@ -24,3 +24,6 @@
 &emsp;6. Circumference of a circle
 &emsp;7. Eligibility to vote
 &emsp;8. Count of positive, negative and zero numbers 
+&emsp;9. Power
+&emsp;10. Greatest Common Divisor
+&emsp;11. Fibonacci Series
