@@ -27,3 +27,6 @@
 &emsp;9. Power
 &emsp;10. Greatest Common Divisor
 &emsp;11. Fibonacci Series
+
+3. Logical Problems
+&emsp;1. Check even or odd
